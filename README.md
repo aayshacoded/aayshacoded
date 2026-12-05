@@ -1,4 +1,4 @@
-## 👋 About Me
+## About Me
 Business Data Analyst with a technical background in Software Engineering, specializing in commercial reporting and AI-driven process automation. I bridge the gap between technical execution and business strategy; building automated workflows, managing database integrity, and transforming complex operational data into actionable insights that optimize team performance.
 
 ### 🌐 Socials
